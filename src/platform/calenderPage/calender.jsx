@@ -2,7 +2,7 @@ import React from 'react';
 import Sidebar from '../sidebar/sidebar';
 import Header from '../header/header';
 import CalendarComponent from './calenderComp';
-
+import Reminders from '../reminder/reminder'
 
 
 const Calender = () => {
@@ -16,6 +16,10 @@ const Calender = () => {
         <Sidebar/>
         <Header/>
         <CalendarComponent />
+   
+
+        
+      
        
        
         
